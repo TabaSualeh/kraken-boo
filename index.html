@@ -72,7 +72,7 @@
 </head>
 <body>
   <header>
-    <img src="kraboo-logo.jpeg" alt="Kraboo Logo" />
+    <img id="logo-header" src="" alt="Kraboo Logo" />
     <nav>
       <a href="#about">About</a>
       <a href="#whitepaper">Whitepaper</a>
@@ -82,7 +82,7 @@
   </header>
 
   <section class="hero">
-    <img src="kraboo-logo.jpeg" alt="Kraboo" />
+    <img id="logo-hero" src="" alt="Kraboo" />
     <h1>Welcome to Kraboo</h1>
     <p>The meme coin that’s too crabby to ignore. Join the shell-ebration.</p>
     <a href="https://pump.fun/coin/3ECpDpJgDLMyVT4dtYvx1cHGtYyS5aBhNGTTQa27pump" target="_blank" class="btn">Buy on Pump.fun</a>
@@ -135,5 +135,14 @@
     </div>
     <p>&copy; 2025 Kraboo. All rights reserved.</p>
   </footer>
+
+  <script>
+    // Global logo variable
+    const krabooLogo = "kraboo-logo.jpeg";
+
+    // Set the image sources globally
+    document.getElementById("logo-header").src = krabooLogo;
+    document.getElementById("logo-hero").src = krabooLogo;
+  </script>
 </body>
 </html>
